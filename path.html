@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Automation Roadmap - Tree Visualization</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f6f8fa;
+      margin: 0;
+      padding: 24px;
+      color: #222;
+    }
+    .tree-title {
+      font-size: 2rem;
+      font-weight: bold;
+      padding-bottom: 12px;
+      color: #1959c6;
+      text-align: center;
+      letter-spacing: 1px;
+    }
+    .tree, .tree ul {
+      list-style: none;
+      padding-left: 1.2em;
+      margin: 0;
+    }
+    .tree {
+      background: #fff;
+      max-width: 640px;
+      margin: 0 auto;
+      border-radius: 14px;
+      box-shadow: 0 2px 16px #0002;
+      padding: 24px 22px 10px 16px;
+    }
+    .tree li {
+      position: relative;
+      padding: 7px 0 7px 18px;
+      cursor: pointer;
+      transition: background .12s;
+      border-radius: 5px;
+    }
+    .tree li:hover {
+      background: #f1f7fd;
+    }
+    .tree li .toggle {
+      font-size: 1.08em;
+      font-weight: 700;
+      color: #1959c6;
+      cursor: pointer;
+      margin-right: 4px;
+      vertical-align: middle;
+      display: inline-block;
+      transform: rotate(0deg);
+      transition: transform 0.16s;
+    }
+    .tree li.collapsed > ul {
+      display: none;
+    }
+    .tree li.collapsed > .toggle {
+      transform: rotate(0deg);
+    }
+    .tree li.expanded > .toggle {
+      transform: rotate(90deg);
+    }
+    .tree .leaf {
+      cursor: default;
+      color: #444;
+      font-weight: 400;
+      opacity: .96;
+    }
+    /* For "Quick Tips" and learning paths */
+    .tree .highlight {
+      background: #e2f0fa;
+      color: #095b82;
+      font-weight: 500;
+      border-left: 3px solid #1959c6;
+      padding-left: 9px;
+      border-radius: 4px;
+    }
+    /* Responsive for mobile */
+    @media (max-width: 500px) {
+      .tree {
+        font-size: 15px;
+        padding: 16px 6px 7px 3px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="tree-title">🌳 AI Automations & Agents Roadmap</div>
+  <ul class="tree" id="roadmapTree">
+    <li class="expanded">
+      <span class="toggle">►</span> <b>1. Foundation: Align AI & Business Automation</b>
+      <ul>
+        <li>
+          <span class="toggle">►</span> Learn Core AI Concepts
+          <ul>
+            <li class="leaf">Basics: Machine learning, generative AI, responsible AI</li>
+            <li class="leaf">Focus: NLP for chatbots/virtual agents &amp; process automation</li>
+          </ul>
+        </li>
+        <li>
+          <span class="toggle">►</span> Understand Business Workflows
+          <ul>
+            <li class="leaf">Study processes: Marketing, tourism, healthcare, etc.</li>
+            <li class="leaf">Find automation pain points (lead gen, reminders, content)</li>
+          </ul>
+        </li>
+      </ul>
+    </li>
+    <li class="expanded">
+      <span class="toggle">►</span> <b>2. Master Low-Code/No-Code AI Automation Tools</b>
+      <ul>
+        <li>
+          <span class="toggle">►</span> Expand Beyond N8n
+          <ul>
+            <li class="leaf">Zapier, Make.com, Tray.io</li>
+            <li class="leaf">Microsoft Power Automate, AI Builder, AppSheet, Pipedream, Robocorp, CustomGPT</li>
+          </ul>
+        </li>
+        <li>
+          <span class="toggle">►</span> AI Agent Builders
+          <ul>
+            <li class="leaf">Cognizant Synapse, LangChain, Botpress, Voiceflow, Dialogflow</li>
+            <li class="leaf">Custom Apps: OpenAI API, Google Vertex AI (drag-and-drop supported)</li>
+          </ul>
+        </li>
+      </ul>
+    </li>
+    <li class="expanded">
+      <span class="toggle">►</span> <b>3. Build Practical Projects For Each Niche</b>
+      <ul>
+        <li>
+          <span class="toggle">►</span> Project Ideas
+          <ul>
+            <li class="leaf">Marketing: AI chatbots, lead scoring, email personalization, content automation</li>
+            <li class="leaf">Tourism: Virtual tour planners, AI guides, booking assistants</li>
+            <li class="leaf">Healthcare: Patient query bots, appointment reminders, triage assistants</li>
+          </ul>
+        </li>
+        <li>
+          <span class="toggle">►</span> Combine APIs
+          <ul>
+            <li class="leaf">N8n/Zapier/Make + Business Apps (Hubspot, Salesforce, GCal, Twilio, WhatsApp, etc.)</li>
+            <li class="leaf">AI APIs: GPT, image analysis, Whisper transcription</li>
+          </ul>
+        </li>
+        <li class="leaf">Showcase: Public templates, video demos, blog posts</li>
+      </ul>
+    </li>
+    <li class="expanded">
+      <span class="toggle">►</span> <b>4. Monetize: Productize &amp; Sell</b>
+      <ul>
+        <li class="leaf">Freelancing: Sell on Fiverr, Upwork, Toptal</li>
+        <li class="leaf">SaaS: Convert automations into B2B/vertical products</li>
+        <li class="leaf">Marketplaces: N8n, Zapier, Make, etc.</li>
+        <li class="leaf">Consulting: Custom automation packs to local businesses</li>
+      </ul>
+    </li>
+    <li class="expanded">
+      <span class="toggle">►</span> <b>5. Keep Learning &amp; Stay Updated</b>
+      <ul>
+        <li class="leaf">Communities: Newsletters, Discord, Indie Hackers, PH, Reddit</li>
+        <li>
+          <span class="toggle">►</span> Courses &amp; Certifications
+          <ul>
+            <li class="leaf">AI for Everyone (Coursera)</li>
+            <li class="leaf">No-Code AI</li>
+            <li class="leaf">Building AI Agents with LangChain (Udemy)</li>
+          </ul>
+        </li>
+        <li class="leaf">Use Case Log: Note every automation need you see</li>
+      </ul>
+    </li>
+
+    <li class="highlight" style="margin-top:16px;">
+      <b>Sample Learning Path</b>
+      <ul style="margin-left:0; margin-top:3px;">
+        <li class="leaf">Deepen Low-Code Automation (2–3 wks): N8n, Make, Zapier multi-app automations</li>
+        <li class="leaf">Bot/Agent Building (2 wks): Dialogflow, Voiceflow chatbots, business integration</li>
+        <li class="leaf">Integrate AI APIs (2–3 wks): GPT/OpenAI or Google AI</li>
+        <li class="leaf">Launch &amp; Iterate (ongoing): Test, collect feedback, refine</li>
+      </ul>
+    </li>
+    <li class="highlight" style="margin-bottom:10px;">
+      <b>Quick Tips</b>
+      <ul style="margin-left:0; margin-top:3px;">
+        <li class="leaf">Use full-stack skills for custom logic/UI where needed</li>
+        <li class="leaf">Apply for early beta of AI agent tools (mentorship/opportunities)</li>
+        <li class="leaf">Build reusable, high-impact showcase automations first</li>
+      </ul>
+    </li>
+  </ul>
+
+  <script>
+    // Toggle expand/collapse for clicked branches
+    document.querySelectorAll('.tree').forEach(tree => {
+      tree.addEventListener('click', function(e) {
+        const node = e.target.closest('li');
+        if (!node) return;
+        const toggle = e.target.closest('.toggle');
+        // Only toggle when clicking the arrow or the parent li
+        if (toggle) {
+          node.classList.toggle('expanded');
+          node.classList.toggle('collapsed');
+        }
+      });
+      // Start all tree branches expanded
+      tree.querySelectorAll('li').forEach(li => {
+        if (li.querySelector('ul')) {
+          li.classList.add('expanded');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
